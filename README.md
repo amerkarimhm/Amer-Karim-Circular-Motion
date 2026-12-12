@@ -7,8 +7,8 @@ the test suite runs. `g` is 9.8 throughout, as the curriculum uses.
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Circular-Motion-Calculator/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Circular-Motion-Calculator
+- Live page: https://amerkarimhm.github.io/Amer-Karim-Circular-Motion/
+- Source: https://github.com/amerkarimhm/Amer-Karim-Circular-Motion
 
 ## The formulas
 
